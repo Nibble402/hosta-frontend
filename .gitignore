@@ -3,3 +3,8 @@ dist
 outputs
 work
 .env
+
+backend/.venv/
+backend/__pycache__/
+*.jpg
+*.png
